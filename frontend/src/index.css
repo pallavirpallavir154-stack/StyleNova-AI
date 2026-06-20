@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #fbf8fb;
+    color: #2d1e3d;
+    @apply font-sans transition-colors duration-300 antialiased overflow-x-hidden;
+  }
+  
+  /* Scrollbar Customization */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background-color: rgba(138, 95, 166, 0.2);
+    border-radius: 9999px;
+    transition: background-color 0.2s;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(244, 63, 94, 0.4);
+  }
+}
+
+/* Light Glassmorphic Luxury styling */
+.luxury-glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 10px 30px -10px rgba(124, 92, 255, 0.08);
+}
+
+.luxury-gradient-bg {
+  background: linear-gradient(135deg, #F6F7FB 0%, #E9E6FF 100%);
+}
+
+/* Card Glow Effects */
+.purple-glow-effect {
+  box-shadow: 0 15px 30px -5px rgba(124, 92, 255, 0.15);
+}
+
+.pink-glow-effect {
+  box-shadow: 0 15px 30px -5px rgba(244, 63, 94, 0.15);
+}
+
+/* Custom Animations */
+@keyframes floatUp {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-luxury-float {
+  animation: floatUp 6s infinite ease-in-out;
+}
+
+/* Custom Pinterest Card Columns mapping */
+.pinterest-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  grid-gap: 20px;
+  grid-auto-flow: dense;
+}
+
+.pinterest-card {
+  break-inside: avoid;
+  margin-bottom: 20px;
+}
